@@ -1,0 +1,6 @@
+.head-sheet { width:var(--sheet-width,380px); box-sizing:border-box; padding:6px; }
+.head-action { margin:6px 4px 2px; font-size:12px; }
+.head-bridge { position:absolute; display:none; pointer-events:none; }
+@media (hover:hover) and (pointer:fine) {
+  .head-link[data-active] .head-bridge { display:block; pointer-events:auto; }
+}
